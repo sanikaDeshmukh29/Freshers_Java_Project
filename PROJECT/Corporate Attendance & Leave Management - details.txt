@@ -1,0 +1,78 @@
+🔹 PROJECT 1: Corporate Leave & Attendance Management System
+1. Project Title
+HR Leave, Attendance & Approval Workflow
+
+2. Real-World Problem
+Manual leave management causes:
+
+Payroll errors
+
+HR disputes
+
+Approval delays
+
+3. Key Features
+Basic
+
+Apply leave
+
+Manager approval
+
+Leave balance tracking
+
+Advanced
+
+Multi-level approval
+
+Holiday calendars
+
+Auto leave deduction
+
+Attendance integration
+
+Role-based dashboards
+
+4. Tech Stack
+Spring Boot
+
+Spring Security
+
+JWT
+
+JPA
+
+MySQL
+
+5. Database Design
+employees
+
+leave_requests
+
+leave_balance
+
+approval_logs
+
+6. Security
+Role-based authorization
+
+Approval permissions
+
+Audit trail
+
+7. Optional Enhancements
+Email notifications
+
+Attendance via CSV upload
+
+Admin analytics
+
+8. Interviewer Focus
+Workflow design
+
+Role segregation
+
+Data integrity
+
+Why it stands out:
+
+Teaches business workflows, not just APIs.
